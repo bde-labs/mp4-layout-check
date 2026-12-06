@@ -1,0 +1,8 @@
+samples/base.mov moov-last warning: moov at offset 2436 comes after mdat at offset 28: not fast-start; a web player must fetch the end of the file first
+samples/base.mov ftyp info: major brand "qt  ", minor version 512, compatible brands "qt  "
+samples/base.mov box index=0 type=ftyp offset=0 size=20 header=8
+samples/base.mov box index=1 type=wide offset=20 size=8 header=8
+samples/base.mov box index=2 type=mdat offset=28 size=2408 header=8
+samples/base.mov box index=3 type=moov offset=2436 size=574 header=8
+samples/base.mov track trak=1 id=1 handler=vide timescale=12800 duration_s=2.000 chunks=3
+samples/base.mov track trak=2 id=2 handler=soun timescale=44100 duration_s=2.000 chunks=3

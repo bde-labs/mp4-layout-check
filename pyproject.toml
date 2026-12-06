@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mp4-layout-check"
+version = "0.1.0"
+description = "Offline MP4/MOV box-layout checker: moov placement, faststart, fragments, truncation, and chunk offsets outside mdat."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["mp4", "mov", "isobmff", "faststart", "video", "container", "linter", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Multimedia :: Video",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+mp4-layout-check = "mp4_layout_check:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/mp4-layout-check"
+Repository = "https://github.com/bde-labs/mp4-layout-check"
+Issues = "https://github.com/bde-labs/mp4-layout-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["mp4_layout_check*"]
