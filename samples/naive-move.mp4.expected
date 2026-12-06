@@ -1,0 +1,8 @@
+samples/naive-move.mp4 ftyp info: major brand isom, minor version 512, compatible brands isom iso2 avc1 mp41
+samples/naive-move.mp4 stco-outside-mdat error: trak 1: 1 of 3 chunk offsets in stco fall outside every mdat payload; first bad offset 48; first offset 48 is 574 bytes before the first mdat payload at 622; equal to the size of moov: a moov moved to the front without patching the offset table
+samples/naive-move.mp4 box index=0 type=ftyp offset=0 size=32 header=8
+samples/naive-move.mp4 box index=1 type=moov offset=32 size=574 header=8
+samples/naive-move.mp4 box index=2 type=free offset=606 size=8 header=8
+samples/naive-move.mp4 box index=3 type=mdat offset=614 size=2408 header=8
+samples/naive-move.mp4 track trak=1 id=1 handler=vide timescale=12800 duration_s=2.000 chunks=3
+samples/naive-move.mp4 track trak=2 id=2 handler=soun timescale=44100 duration_s=2.000 chunks=3

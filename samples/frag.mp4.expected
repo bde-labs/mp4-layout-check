@@ -1,0 +1,11 @@
+samples/frag.mp4 fragmented info: moof present: fragmented file; the chunk-offset check is skipped
+samples/frag.mp4 ftyp info: major brand iso5, minor version 512, compatible brands iso5 iso6 mp41
+samples/frag.mp4 box index=0 type=ftyp offset=0 size=28 header=8
+samples/frag.mp4 box index=1 type=moov offset=28 size=622 header=8
+samples/frag.mp4 box index=2 type=moof offset=650 size=48 header=8
+samples/frag.mp4 box index=3 type=mdat offset=698 size=1208 header=8
+samples/frag.mp4 box index=4 type=moof offset=1906 size=48 header=8
+samples/frag.mp4 box index=5 type=mdat offset=1954 size=1208 header=8
+samples/frag.mp4 box index=6 type=mfra offset=3162 size=24 header=8
+samples/frag.mp4 track trak=1 id=1 handler=vide timescale=12800 duration_s=0.000 chunks=0
+samples/frag.mp4 track trak=2 id=2 handler=soun timescale=44100 duration_s=0.000 chunks=0

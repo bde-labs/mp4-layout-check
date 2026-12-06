@@ -1,0 +1,9 @@
+samples/tail-zeros.mp4 trailing-bytes warning: top level: 64 bytes after the last complete box at offset 3022 do not form a box header
+samples/tail-zeros.mp4 moov-last warning: moov at offset 2448 comes after mdat at offset 40: not fast-start; a web player must fetch the end of the file first
+samples/tail-zeros.mp4 ftyp info: major brand isom, minor version 512, compatible brands isom iso2 avc1 mp41
+samples/tail-zeros.mp4 box index=0 type=ftyp offset=0 size=32 header=8
+samples/tail-zeros.mp4 box index=1 type=free offset=32 size=8 header=8
+samples/tail-zeros.mp4 box index=2 type=mdat offset=40 size=2408 header=8
+samples/tail-zeros.mp4 box index=3 type=moov offset=2448 size=574 header=8
+samples/tail-zeros.mp4 track trak=1 id=1 handler=vide timescale=12800 duration_s=2.000 chunks=3
+samples/tail-zeros.mp4 track trak=2 id=2 handler=soun timescale=44100 duration_s=2.000 chunks=3
